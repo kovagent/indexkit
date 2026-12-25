@@ -102,11 +102,11 @@ Updated by the nightly from the bundled data:
 | Index | History from | Daily holdings with weights from | Newest day |
 |---|---|---|---|
 | S&P 500 | 1996-01 | 2026-04 | 2026-12-23, 503 members |
-| S&P MidCap 400 | 2019-12 | 2026-09 | 2026-12-23, 400 members |
-| S&P SmallCap 600 | 2019-12 | 2026-09 | 2026-12-23, 603 members |
-| Nasdaq-100 | 2019-12 | 2026-09 | 2026-12-24, 101 members |
+| S&P MidCap 400 | 2019-12 | 2026-09 | 2026-12-24, 400 members |
+| S&P SmallCap 600 | 2019-12 | 2026-09 | 2026-12-24, 603 members |
+| Nasdaq-100 | 2019-12 | 2026-09 | 2026-12-25, 101 members |
 | Dow Jones Industrial Average | 2020-01 | 2026-04 | 2026-12-23, 30 members |
-| Russell 2000 | 2019-12 | 2026-09 | 2026-12-23, 1966 members |
+| Russell 2000 | 2019-12 | 2026-09 | 2026-12-24, 1966 members |
 <!-- coverage:end -->
 
 Before daily holdings start, a day comes from the quarterly holdings (weights and CUSIPs, from 2019) or a membership list (tickers only: daily for the S&P 500 from 1996, monthly for the Nasdaq-100 and Dow from 2023-07). `latest(id)` returns the newest day, `on(id, date)` any other.
