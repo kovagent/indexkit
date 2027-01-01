@@ -104,7 +104,7 @@ Updated by the nightly from the bundled data:
 | S&P 500 | 1996-01 | 2026-04 | 2026-12-30, 503 members |
 | S&P MidCap 400 | 2019-12 | 2026-09 | 2026-12-30, 400 members |
 | S&P SmallCap 600 | 2019-12 | 2026-09 | 2026-12-30, 603 members |
-| Nasdaq-100 | 2019-12 | 2026-09 | 2026-12-31, 101 members |
+| Nasdaq-100 | 2019-12 | 2026-09 | 2027-01-01, 101 members |
 | Dow Jones Industrial Average | 2020-01 | 2026-04 | 2026-12-30, 30 members |
 | Russell 2000 | 2019-12 | 2026-09 | 2026-12-30, 1964 members |
 <!-- coverage:end -->
